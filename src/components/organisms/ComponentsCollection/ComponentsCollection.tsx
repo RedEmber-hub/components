@@ -8,7 +8,11 @@ export default function ComponentsCollection() {
       <div className="components-collection__main">
         <ComponentsCollectionHeader />
 
-        <ComponentsCollectionContent />
+        <ComponentsCollectionContent componentName="Dropdown" />
+
+        <ComponentsCollectionContent componentName="Dropdown" />
+
+        <ComponentsCollectionContent componentName="Dropdown" />
       </div>
     </>
   );

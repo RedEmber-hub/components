@@ -1,7 +1,8 @@
 import { Dropdown } from '@/components/atoms/Dropdown';
+import { ComponentsCollectionContentProps } from './ComponentsCollectionContent.type';
 import './ComponentsCollectionContent.scss';
 
-export default function ComponentsCollectionContent() {
+export default function ComponentsCollectionContent({ componentName }: ComponentsCollectionContentProps) {
   const options = [
     { value: 'Moscow', label: 'Москва' },
     { value: 'Tbilisi', label: 'Тбилиси' },
@@ -17,7 +18,7 @@ export default function ComponentsCollectionContent() {
         <div className="components-collection__item">
           <div className="components-collection__title-hr">
             <div className="components-collection__title">
-              <span className="body-small body-small--semibold">Dropdown</span>
+              <span className="body-small body-small--semibold">{componentName}</span>
             </div>
 
             <hr />
