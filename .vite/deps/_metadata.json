@@ -1,0 +1,25 @@
+{
+  "hash": "4548b096",
+  "configHash": "b4cb15c1",
+  "lockfileHash": "16f96e51",
+  "browserHash": "779823f4",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "b4f841ba",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "99b1a369",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-LPXEK25B": {
+      "file": "chunk-LPXEK25B.js"
+    }
+  }
+}
